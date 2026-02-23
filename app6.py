@@ -8,8 +8,8 @@ st.markdown("""
             
             background-color:green;
             color:white;
-            border-radius:50%
-            </style>}
+            border-radius:50%}
+            </style>
             """,unsafe_allow_html=True)
 
 st.title("welcome to basic streamlit app")
@@ -23,5 +23,6 @@ if st.button("show details"):
     st.write("name2",name2)
     st.write("age",age)
     st.write("city",city)
+
 
 
